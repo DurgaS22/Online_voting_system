@@ -1,0 +1,289 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#3b3a3a;
+}
+
+/* Dashboard Layout */
+
+.dashboard{
+    display:flex;
+    min-height:100vh;
+    background:#3b3a3a;
+}
+
+/* Sidebar */
+
+.sidebar{
+    width:270px;
+
+    background:#2a2a2a;
+
+    padding:30px 20px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    border-right:1px solid rgba(255,255,255,0.08);
+}
+
+/* Brand */
+
+.brand-box{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.brand-icon{
+    width:55px;
+    height:55px;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        #3b82f6,
+        #2563eb
+    );
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    font-size:28px;
+}
+
+.logo{
+    color:rgb(243, 241, 241);
+    font-size:24px;
+    font-weight:700;
+}
+
+.logo-subtitle{
+    color:#a1a1aa;
+    font-size:12px;
+}
+
+/* Sidebar Links */
+
+.sidebar nav{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.sidebar nav a{
+    text-decoration:none;
+
+    color:#d4d4d8;
+
+    padding:14px 18px;
+
+    border-radius:12px;
+
+    transition:0.3s;
+}
+.sidebar nav a:hover{
+    background:#3b82f6;
+    color:rgb(235, 230, 230);
+}
+
+/* Logout */
+
+.logout-btn{
+    padding:14px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ef4444;
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.logout-btn:hover{
+    background:#dc2626;
+}
+
+/* Main Content */
+
+.main-content{
+    flex:1;
+    padding:35px;
+}
+
+/* Top Bar */
+
+.topbar{
+    margin-bottom:25px;
+}
+
+.topbar h1{
+    color:white;
+    font-size:34px;
+    font-weight:700;
+}
+
+.topbar p{
+    color:#d1d5db;
+    margin-top:5px;
+}
+
+/* Welcome Banner */
+
+.welcome-card{
+    background:linear-gradient(
+        135deg,
+        #5474b9,
+        #4566d5
+    );
+
+   
+    padding:40px;
+
+    border-radius:25px;
+
+    color:rgb(245, 226, 226);
+
+    margin-bottom:30px;
+
+    box-shadow:
+    0 10px 30px rgba(37,99,235,0.25);
+}
+
+.welcome-card h2{
+    font-size:32px;
+    margin-bottom:15px;
+}
+
+.welcome-card p{
+    max-width:700px;
+
+    line-height:1.8;
+
+    margin-bottom:25px;
+
+    color:#e5e7eb;
+}
+
+.vote-btn{
+    display:inline;
+
+    text-decoration:none;
+
+    background:white;
+
+    color:#2563eb;
+
+    padding:12px 28px;
+
+    border-radius:12px;
+
+    font-weight:600;
+
+    transition:0.3s;
+}
+
+.vote-btn:hover{
+    transform:translateY(-2px);
+}
+
+/* Statistics */
+
+.stats-grid{
+
+    display:grid;
+
+    grid-template-columns:
+    repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+}
+
+.stat-card{
+
+    background:#2a2a2a;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:18px;
+
+    padding:25px;
+
+    transition:0.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-5px);
+}
+
+.stat-dot{
+    width:12px;
+    height:12px;
+
+    border-radius:50%;
+
+    margin-bottom:15px;
+}
+
+.blue{
+    background:#3b82f6;
+}
+
+.green{
+    background:#22c55e;
+}
+
+.purple{
+    background:#a855f7;
+}
+
+.stat-card h3{
+    color:#d1d5db;
+    font-size:15px;
+    margin-bottom:10px;
+}
+
+.stat-card h2{
+    color:white;
+    font-size:32px;
+    font-weight:700;
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .dashboard{
+        flex-direction:column;
+    }
+
+    .sidebar{
+        width:100%;
+    }
+
+    .main-content{
+        padding:20px;
+    }
+
+    .welcome-card h2{
+        font-size:26px;
+    }
+}

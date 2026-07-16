@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins",sans-serif;
+}
+
+
+
+/* Full Page */
+
+.admin-login-container{
+
+    min-height:100vh;
+
+    background:#3b3a3a;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:20px;
+
+}
+
+
+
+/* Login Card */
+
+
+.admin-login-card{
+
+    width:420px;
+
+    background:#292929;
+
+    padding:45px 40px;
+
+    border-radius:24px;
+
+    text-align:center;
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    box-shadow:
+    0 20px 50px rgba(0,0,0,0.35);
+
+    transition:.3s;
+
+}
+
+
+
+.admin-login-card:hover{
+
+    transform:translateY(-5px);
+
+    border-color:#2563eb;
+
+}
+
+
+
+
+
+/* Heading */
+
+
+.admin-login-card h1{
+
+    color:white;
+
+    font-size:30px;
+
+    margin-bottom:10px;
+
+    font-weight:700;
+
+}
+
+
+
+.admin-login-card p{
+
+    color:#9ca3af;
+
+    font-size:14px;
+
+    margin-bottom:30px;
+
+}
+
+
+
+
+
+/* Input */
+
+
+.admin-login-card input{
+
+    width:100%;
+
+    padding:15px;
+
+    background:#3a3a3a;
+
+    border:none;
+
+    outline:none;
+
+    border-radius:12px;
+
+    color:white;
+
+    font-size:15px;
+
+    margin-bottom:25px;
+
+    border:1px solid transparent;
+
+    transition:.3s;
+
+}
+
+
+
+.admin-login-card input::placeholder{
+
+    color:#9ca3af;
+
+}
+
+
+
+.admin-login-card input:focus{
+
+    border-color:#2563eb;
+
+    background:#333333;
+
+}
+
+
+
+
+
+
+/* Button */
+
+
+.admin-login-card button{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.admin-login-card button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+    box-shadow:
+    0 10px 25px rgba(37,99,235,.35);
+
+}
+
+
+
+
+/* Security Icon Effect */
+
+
+.admin-login-card h1:first-letter{
+
+    font-size:35px;
+
+}
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:500px){
+
+
+.admin-login-card{
+
+    width:100%;
+
+    padding:35px 25px;
+
+}
+
+
+}
